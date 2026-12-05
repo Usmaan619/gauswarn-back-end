@@ -33,9 +33,9 @@ app.use(express.urlencoded({ extended: true, limit: "50mb" }));
 
 // 🔒 CORS — only allow your frontend domains
 const allowedOrigins = [
-  "https://admin.gauswarn.com",
-  "https://gauswarn.com",
-  "https://www.gauswarn.com",
+  "https://admin.gauswarn.in",
+  "https://gauswarn.in",
+  "https://www.gauswarn.in",
   "http://localhost:3000",
   "http://localhost:3001",
 ];

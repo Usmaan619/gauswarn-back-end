@@ -233,7 +233,7 @@ const orderConfirmationTemplate = (orderData) => {
               <table border="0" cellpadding="0" cellspacing="0" align="center" style="margin: 0 auto;">
                 <tr>
                   <td align="center" style="background-color: #8B6914; border-radius: 6px;">
-                    <a href="https://gauswarn.com/products" target="_blank" style="display: inline-block; padding: 12px 24px; font-family: 'Poppins', sans-serif; font-size: 14px; color: #ffffff; text-decoration: none; font-weight: 600;">Continue Shopping →</a>
+                    <a href="https://gauswarn.in/products" target="_blank" style="display: inline-block; padding: 12px 24px; font-family: 'Poppins', sans-serif; font-size: 14px; color: #ffffff; text-decoration: none; font-weight: 600;">Continue Shopping →</a>
                   </td>
                 </tr>
               </table>
@@ -247,7 +247,7 @@ const orderConfirmationTemplate = (orderData) => {
               <p style="color: #d4b896; font-size: 12px; margin: 0 0 4px; line-height: 1.4;">📍 11, Sapna Sangeeta Rd, Manish Baag Colony,</p>
               <p style="color: #d4b896; font-size: 12px; margin: 0 0 8px; line-height: 1.4;">New Agrawal Nagar, Indore, Madhya Pradesh 452001</p>
               <p style="color: #d4b896; font-size: 12px; margin: 0 0 4px;">📞 +91-96857-15905 &nbsp;|&nbsp; +91-74709-15905</p>
-              <p style="color: #d4b896; font-size: 12px; margin: 0 0 16px;">✉️ gauswarn@gmail.com &nbsp;|&nbsp; info@gauswarn.com</p>
+              <p style="color: #d4b896; font-size: 12px; margin: 0 0 16px;">✉️ gauswarn@gmail.com &nbsp;|&nbsp; info@gauswarn.in</p>
               <hr style="border: none; border-top: 1px solid #6b5a4a; margin: 0 0 12px;" />
               <p style="color: #9a8b7a; font-size: 11px; margin: 0;">© ${new Date().getFullYear()} Gauswarn India. All rights reserved.</p>
               <p style="color: #9a8b7a; font-size: 10px; margin: 4px 0 0;">This is an automated order confirmation email.</p>
